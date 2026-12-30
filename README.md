@@ -1,11 +1,18 @@
 ## Welcome!
 
-I'm a self-taught software developer from Curitiba, Brazil. I enjoy building tools that simplify complicated workflows, from inventory reconciliation to interactive map editors.
+Hi, I'm Neto, a self-taught developer from Curitiba, Brazil.
 
-I work primarily with Python, TypeScript, Svelte, Rust and SQLite.
+I like figuring out how things connect, and I learn by automating them.
 
-I'm currently exploring REST APIs, intelligent automation and AI-assisted software development.
+### Some things I've built
 
-Outside programming, I enjoy worldbuilding, pixel art and game design.
+- [Stockdiff](https://github.com/lusodex/stockdiff): checks a supplier's price list against a shop's catalog
+- [Lantern Atlas](https://github.com/lusodex/lantern-atlas): a map editor for tabletop game masters who need to keep secrets
+- [Kiln Club](https://github.com/lusodex/kiln-club): workshop bookings and guest messaging for a ceramics studio
+- [Pressfold](https://github.com/lusodex/pressfold): a price calculator for printing zines
 
-Languages: Portuguese (native) · English (advanced)
+I mostly use Python, TypeScript, Svelte, Rust and SQLite. Lately I've been exploring APIs and AI agents.
+
+Away from code, I'm into worldbuilding, pixel art and game design (I really like systems).
+
+Portuguese (native) · English (advanced)
